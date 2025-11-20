@@ -1,0 +1,36 @@
+# Archivo de requerimientos para Proceso Solicitante
+# Formato: TIPO_OPERACION,CODIGO_LIBRO,USUARIO
+# Tipos válidos: devolver, renovar, prestar
+# Generado para Sede2
+#
+
+devolver,ISBN-000755,usuario0219
+devolver,ISBN-000720,usuario0256
+renovar,ISBN-000554,usuario0243
+devolver,ISBN-000894,usuario0162
+devolver,ISBN-000656,usuario0001
+renovar,ISBN-000793,usuario0117
+renovar,ISBN-000801,usuario0015
+devolver,ISBN-000657,usuario0254
+renovar,ISBN-000854,usuario0054
+devolver,ISBN-000787,usuario0271
+renovar,ISBN-000662,usuario0210
+prestar,ISBN-000538,usuario0135
+renovar,ISBN-000961,usuario0005
+renovar,ISBN-000512,usuario0120
+renovar,ISBN-000664,usuario0226
+renovar,ISBN-000575,usuario0229
+devolver,ISBN-000748,usuario0299
+prestar,ISBN-000785,usuario0177
+prestar,ISBN-000993,usuario0276
+devolver,ISBN-000988,usuario0259
+prestar,ISBN-000909,usuario0068
+devolver,ISBN-000531,usuario0050
+devolver,ISBN-000544,usuario0253
+devolver,ISBN-000642,usuario0144
+renovar,ISBN-000682,usuario0032
+devolver,ISBN-000613,usuario0282
+prestar,ISBN-000865,usuario0098
+prestar,ISBN-000657,usuario0157
+renovar,ISBN-000620,usuario0144
+prestar,ISBN-000852,usuario0300
